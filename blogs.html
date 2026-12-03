@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogs - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">My Portfolio</div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="container">
+  <h1 class="page-title">My Blog</h1>
+
+  <div class="blog-list">
+    <div class="blog-post" id="post-1">
+      <h3>Building Personal Portfolio-Website</h3>
+      <div class="blog-meta">
+        <span><strong>Category:</strong> Web Development</span> |
+        <span><strong>Date:</strong> 2026-12-01</span>
+      </div>
+      <p>I designed and implemented portfolio using HTML, CSS, JavaScript, and PHP, with pages for Home, About, Skills, Projects, Gallery, Blog, and Contact.</p>
+      <button type="button" class="btn blog-toggle" aria-expanded="false" aria-controls="post-1-details">Read More</button>
+      <div class="blog-details" id="post-1-details">
+        <p>I focused on creating a consistent design system, responsive navigation, reusable components, and accessible interactions across every page.</p>
+      </div>
+    </div>
+
+    <div class="blog-post" id="post-2">
+      <h3>Personality Dataset Analysis with Python</h3>
+      <div class="blog-meta">
+        <span><strong>Category:</strong> Python Data Analysis</span> |
+        <span><strong>Date:</strong> 2025-05-15</span>
+      </div>
+      <p>I explored, cleaned, and visualized in personality dataset, and what I learned from it that friend circles play a significant role in shaping individual personalities.</p>
+      <button type="button" class="btn blog-toggle" aria-expanded="false" aria-controls="post-2-details">Read More</button>
+      <div class="blog-details" id="post-2-details">
+        <p>The project combined cleaning, exploratory analysis, and visualization to turn survey variables into clear and defensible findings.</p>
+      </div>
+    </div>
+
+    <div class="blog-post" id="post-3">
+      <h3>Air Quality in Nepal: A Data Analysis Project</h3>
+      <div class="blog-meta">
+        <span><strong>Category:</strong> Project Reflection</span> |
+        <span><strong>Date:</strong> 2025-11-10</span>
+      </div>
+      <p>I conducted a statistical analysis on air quality data in Nepal, uncovering insights into the factors affecting air pollution and their impact on public health.</p>
+      <button type="button" class="btn blog-toggle" aria-expanded="false" aria-controls="post-3-details">Read More</button>
+      <div class="blog-details" id="post-3-details">
+        <p>The analysis emphasizes statistical summaries and thoughtfully designed charts so complex air-quality patterns are easier to understand.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; <span data-year></span> Pramod Shrestha. All rights reserved.</p>
+  <div class="social-links">
+    <a href="https://instagram.com/canvaschat">Instagram</a>
+    <a href="https://github.com/NEPA369">GitHub</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
